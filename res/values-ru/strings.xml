@@ -60,4 +60,18 @@
 
     <!-- Toast -->
     <string name="gesture_detected">Быстрое касание распознано!</string>
+    <string name="action_screenshot_value">screenshot</string>
+    <string name="action_partial_screenshot_value">partial_screenshot</string>
+    <string name="action_assistant_value">assistant</string>
+    <string name="action_contextual_search_value">contextual_search</string>
+    <string name="action_silence_call_value">silence_call</string>
+    <string name="action_media_value">media</string>
+    <string name="action_overview_value">overview</string>
+    <string name="action_notifications_value">notifications</string>
+    <string name="action_camera_value">camera</string>
+    <string name="action_power_menu_value">power_menu</string>
+    <string name="action_mute_value">mute</string>
+    <string name="action_flashlight_value">flashlight</string>
+    <string name="action_screen_value">screen</string>
+    <string name="action_launch_value">launch</string>
 </resources>
